@@ -68,7 +68,7 @@ jobs:
       - name: Hashed requirements export is current
         run: |
           uv lock --check
-          uv export --frozen --format requirements-txt --hashes --no-emit-project --all-extras --no-dev -o /tmp/requirements.check.txt
+          uv export --frozen --format requirements-txt --hashes --no-emit-project --all-extras --no-dev --no-header -o /tmp/requirements.check.txt
           diff -u requirements.lock.txt /tmp/requirements.check.txt
       - name: pip-audit on the locked runtime dependencies
         run: uv run pip-audit -r requirements.lock.txt --require-hashes --disable-pip
