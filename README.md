@@ -24,7 +24,7 @@
 
 ## Why
 
-Teachers already grade inside Classroom. At the end of a term they still rebuild the picture by hand: who is below the cut, who has not handed in, which draft grades were never returned. This repository is the pattern the author used for the quarterly evaluation in a public secondary school in Navarra, Spain, rebuilt from scratch with fictional data.
+Teachers already grade inside Classroom. At the end of a term they still rebuild the picture by hand: who is below the cut, who has not handed in, which draft grades were never returned. This repository is the pattern I used for the quarterly evaluation in a public secondary school in Navarra, Spain, rebuilt from scratch with fictional data.
 
 - **Minimal access**: four `.readonly` scopes, checked for an exact match after consent.
 - **A transport that cannot write**: GET only, five exact path shapes, an allowlist of query keys and course ids.
@@ -32,7 +32,7 @@ Teachers already grade inside Classroom. At the end of a term they still rebuild
 - **Respect for manual work**: regenerating the spreadsheet keeps the notes people typed into it.
 
 > [!NOTE]
-> Everything runs locally. The demo needs no account, no keys and no network.
+> Everything runs locally. The demo needs no keys and no network.
 
 ## Quickstart
 
@@ -59,7 +59,7 @@ pip install -e .                                        # then: cgp demo
 |---|---|
 | `cgp auth login / status / revoke` | Consent with the exact scopes, show granted scopes (never the token), revoke and delete |
 | `cgp fetch [--fixtures DIR] --out DIR` | Snapshot courses to private JSON files (0600) |
-| `cgp grade --rules R --snapshot DIR --out out/` | Workbook and CSV; keeps manual edits; exit 3 if the old workbook is unreadable |
+| `cgp grade --rules R --snapshot DIR --out out/` | Workbook and CSV. Keeps manual edits, and exits with 3 if the old workbook is unreadable |
 | `cgp radar --rules R --snapshot DIR [--previous DIR]` | Markdown digest, initials by default |
 | `cgp track --term T1 --rules R --snapshot DIR` | Append-only tracking CSV |
 | `cgp demo` | All of the above on the fixtures |
@@ -97,13 +97,13 @@ grading:
   flag_for_confirmation: [Fail]   # proposed for a human, never final
 ```
 
-A mean exactly on a cut belongs to the upper band; the mean is rounded half up to two decimals first. Full reference: [docs/rules-reference.md](docs/rules-reference.md).
+A mean exactly on a cut belongs to the upper band. The mean is rounded half up to two decimals first. Full reference: [docs/rules-reference.md](docs/rules-reference.md).
 
 ## Security controls
 
 | Control | Where |
 |---|---|
-| Four `.readonly` scopes; granted must equal requested, otherwise the token is not stored | `auth.py`, `tests/test_auth_scopes.py` |
+| Four `.readonly` scopes; the granted scopes must equal the requested ones, otherwise the token is not stored | `auth.py`, `tests/test_auth_scopes.py` |
 | GET-only allowlisted transport, spy session proves no socket use on rejection | `transport.py`, `tests/test_transport_allowlist.py` |
 | Static test: no write verb to Classroom anywhere in `src/` | `tests/test_no_write_path.py` |
 | Token in OS keyring or age file, 0600, never inside a git worktree | `token_store.py`, `safety.py` |
@@ -124,7 +124,7 @@ Details and revocation steps: [SECURITY.md](SECURITY.md), [docs/threat-model.md]
 - It does not read or grade the content of submissions, with AI or otherwise. It computes from the grades the teacher enters in Classroom.
 - Last activity uses the submission update time, which also moves when a grade is returned, so it is approximate.
 - Undated tasks count as due by a class-threshold heuristic; check `due.no_due_date_policy`.
-- Cells in manual sheets are preserved by value; elaborate formatting of sheets this tool does not generate is kept by openpyxl but not guaranteed.
+- Cells in manual sheets are preserved by value. Elaborate formatting of sheets this tool does not generate is kept by openpyxl but not guaranteed.
 - Tested on macOS and Linux with Python 3.11 to 3.13 targets.
 
 ## FAQ
