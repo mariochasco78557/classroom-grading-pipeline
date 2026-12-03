@@ -1,0 +1,38 @@
+# Demo rules: exams weigh 90 %, everything else 10 %, in TECH-1A. The other courses use a simple mean.
+version: 1
+timezone: Europe/Madrid
+terms:
+  T1: {from: 2026-09-08, grades_deadline: 2026-11-20}
+grading:
+  include_drafts: true
+  cap: 10
+  missing_overdue: exclude
+  late_penalty: 0
+  default_mode: simple
+  categories:
+    exam:
+      match: {title_contains: [exam, unit test], topic_contains: [exams]}
+      weight: 0.9
+    other:
+      match: {default: true}
+      weight: 0.1
+  courses:
+    TECH-1A: {mode: weighted}
+  bands:
+    - {label: Fail, below: 5.0}
+    - {label: Pass, min: 5.0}
+    - {label: Good, min: 6.5}
+    - {label: Very good, min: 8.0}
+    - {label: Excellent, min: 9.0}
+  flag_for_confirmation: [Fail]
+due:
+  no_due_date_policy: class_threshold
+  class_threshold: 0.5
+radar:
+  min_overdue_missing: 2
+  mean_below: 5.0
+  drop_vs_previous: 1.5
+  days_without_activity: 14
+  names_in_digest: initials
+export:
+  manual_columns: [Notes]

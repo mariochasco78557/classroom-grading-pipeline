@@ -1,0 +1,73 @@
+course,student_id,student,mean,band,flag,method,counted,drafts_used,handed_in,overdue_missing,late,awaiting_grade,last_activity
+DIGITAL-3,300011,Student C01,5.00,Pass,,simple mean of 12 grade(s),12,0,13,0,0,1,2026-11-07
+DIGITAL-3,300021,Student C02,6.50,Good,,simple mean of 12 grade(s),12,0,13,0,0,1,2026-11-10
+DIGITAL-3,300031,Student C03,,,,no grades yet,0,0,0,12,0,0,
+DIGITAL-3,300041,Student C04,7.33,Good,,simple mean of 12 grade(s),12,12,13,0,0,1,2026-11-08
+DIGITAL-3,300051,Student C05,7.03,Good,,simple mean of 10 grade(s),10,0,10,3,0,0,2026-11-07
+DIGITAL-3,300061,Student C06,9.67,Excellent,,simple mean of 3 grade(s),3,0,3,9,0,0,2026-10-03
+DIGITAL-3,300071,Student C07,3.42,Fail,CONFIRM,simple mean of 9 grade(s),9,0,10,2,0,1,2026-11-03
+DIGITAL-3,300081,Student C08,8.22,Very good,,simple mean of 8 grade(s),8,0,9,4,0,1,2026-11-07
+DIGITAL-3,300091,Student C09,6.53,Good,,simple mean of 10 grade(s),10,0,11,1,0,1,2026-10-28
+DIGITAL-3,300101,Student C10,6.20,Pass,,simple mean of 11 grade(s),11,0,13,0,0,2,2026-11-09
+DIGITAL-3,300111,Student C11,7.48,Good,,simple mean of 10 grade(s),10,1,11,2,0,1,2026-11-09
+DIGITAL-3,300121,Student C12,8.13,Very good,,simple mean of 12 grade(s),12,1,13,0,0,1,2026-11-09
+DIGITAL-3,300131,Student C13,6.98,Good,,simple mean of 12 grade(s),12,0,13,0,0,1,2026-11-09
+DIGITAL-3,300141,Student C14,6.85,Good,,simple mean of 10 grade(s),10,0,10,2,0,0,2026-10-29
+DIGITAL-3,300151,Student C15,5.42,Pass,,simple mean of 13 grade(s),13,1,14,0,0,1,2026-11-09
+DIGITAL-3,300161,Student C16,7.78,Good,,simple mean of 10 grade(s),10,0,11,2,0,1,2026-11-08
+DIGITAL-3,300171,Student C17,5.36,Pass,,simple mean of 11 grade(s),11,0,12,1,0,1,2026-11-08
+DIGITAL-3,300181,Student C18,8.68,Very good,,simple mean of 10 grade(s),10,0,12,1,0,2,2026-11-09
+DIGITAL-3,300191,Student C19,7.55,Good,,simple mean of 11 grade(s),11,0,13,1,0,2,2026-11-09
+DIGITAL-3,300201,Student C20,8.58,Very good,,simple mean of 10 grade(s),10,0,11,1,0,1,2026-10-29
+DIGITAL-3,300211,Student C21,5.04,Pass,,simple mean of 7 grade(s),7,0,8,4,0,1,2026-10-29
+DIGITAL-3,300221,Student C22,5.65,Pass,,simple mean of 12 grade(s),12,0,13,0,0,1,2026-11-08
+DIGITAL-3,300231,Student C23,6.63,Good,,simple mean of 10 grade(s),10,1,11,2,0,1,2026-11-09
+DIGITAL-3,300241,Student C24,4.95,Fail,CONFIRM,simple mean of 5 grade(s),5,0,6,6,0,1,2026-10-31
+ROBOTICS-2,200011,Student B01,5.00,Pass,,simple mean of 14 grade(s),14,0,15,0,0,1,2026-11-07
+ROBOTICS-2,200021,Student B02,6.50,Good,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-07
+ROBOTICS-2,200031,Student B03,,,,no grades yet,0,0,0,15,0,0,
+ROBOTICS-2,200041,Student B04,5.20,Pass,,simple mean of 15 grade(s),15,15,15,0,0,0,2026-11-09
+ROBOTICS-2,200051,Student B05,6.98,Good,,simple mean of 14 grade(s),14,0,15,0,9,1,2026-11-09
+ROBOTICS-2,200061,Student B06,9.50,Excellent,,simple mean of 3 grade(s),3,0,3,12,0,0,2026-09-30
+ROBOTICS-2,200071,Student B07,3.39,Fail,CONFIRM,simple mean of 11 grade(s),11,1,11,4,0,0,2026-11-07
+ROBOTICS-2,200081,Student B08,7.14,Good,,simple mean of 11 grade(s),11,1,11,4,0,0,2026-11-08
+ROBOTICS-2,200091,Student B09,8.23,Very good,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-09
+ROBOTICS-2,200101,Student B10,7.46,Good,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-07
+ROBOTICS-2,200111,Student B11,5.16,Pass,,simple mean of 14 grade(s),14,1,14,1,0,0,2026-11-08
+ROBOTICS-2,200121,Student B12,8.67,Very good,,simple mean of 14 grade(s),14,0,15,0,0,1,2026-11-07
+ROBOTICS-2,200131,Student B13,5.62,Pass,,simple mean of 13 grade(s),13,0,14,1,0,1,2026-11-08
+ROBOTICS-2,200141,Student B14,7.78,Good,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-08
+ROBOTICS-2,200151,Student B15,5.51,Pass,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-08
+ROBOTICS-2,200161,Student B16,4.96,Fail,CONFIRM,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-07
+ROBOTICS-2,200171,Student B17,6.25,Pass,,simple mean of 14 grade(s),14,0,15,0,0,1,2026-11-08
+ROBOTICS-2,200181,Student B18,8.87,Very good,,simple mean of 14 grade(s),14,0,14,1,0,0,2026-11-06
+ROBOTICS-2,200191,Student B19,5.26,Pass,,simple mean of 13 grade(s),13,1,13,2,0,0,2026-11-08
+ROBOTICS-2,200201,Student B20,7.12,Good,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-08
+ROBOTICS-2,200211,Student B21,8.67,Very good,,simple mean of 15 grade(s),15,1,15,0,0,0,2026-11-09
+ROBOTICS-2,200221,Student B22,9.20,Excellent,,simple mean of 14 grade(s),14,1,14,1,0,0,2026-11-07
+ROBOTICS-2,200231,Student B23,6.34,Pass,,simple mean of 14 grade(s),14,0,15,0,0,1,2026-11-07
+ROBOTICS-2,200241,Student B24,7.93,Good,,simple mean of 10 grade(s),10,1,10,5,0,0,2026-11-08
+TECH-1A,100011,Student A01,5.00,Pass,,weighted: exam 90% (3) + other 10% (10),13,0,15,0,0,2,2026-11-09
+TECH-1A,100021,Student A02,6.50,Good,,weighted: exam 90% (4) + other 10% (11),15,2,15,0,0,0,2026-11-09
+TECH-1A,100031,Student A03,,,,no grades yet,0,0,0,14,0,0,
+TECH-1A,100041,Student A04,8.36,Very good,,weighted: exam 90% (4) + other 10% (11),15,15,15,0,0,0,2026-11-09
+TECH-1A,100051,Student A05,7.09,Good,,weighted: exam 90% (3) + other 10% (10),13,0,14,1,9,1,2026-11-10
+TECH-1A,100061,Student A06,9.75,Excellent,,weighted fallback: only other (2); no grades in exam,2,0,2,12,0,0,2026-10-02
+TECH-1A,100071,Student A07,4.10,Fail,CONFIRM,weighted: exam 90% (2) + other 10% (10),12,1,12,2,0,0,2026-11-08
+TECH-1A,100081,Student A08,7.76,Good,,weighted: exam 90% (2) + other 10% (8),10,0,11,3,0,1,2026-11-08
+TECH-1A,100091,Student A09,9.12,Excellent,,weighted: exam 90% (4) + other 10% (10),14,2,14,1,0,0,2026-11-09
+TECH-1A,100101,Student A10,7.15,Good,,weighted: exam 90% (3) + other 10% (11),14,1,15,0,0,1,2026-11-09
+TECH-1A,100111,Student A11,6.31,Pass,,weighted: exam 90% (3) + other 10% (10),13,0,15,0,0,2,2026-11-09
+TECH-1A,100121,Student A12,8.47,Very good,,weighted: exam 90% (2) + other 10% (10),12,1,13,2,0,1,2026-11-09
+TECH-1A,100131,Student A13,5.15,Pass,,weighted: exam 90% (4) + other 10% (8),12,1,12,2,0,0,2026-11-08
+TECH-1A,100141,Student A14,7.33,Good,,weighted: exam 90% (4) + other 10% (11),15,2,15,0,0,0,2026-11-09
+TECH-1A,100151,Student A15,8.28,Very good,,weighted: exam 90% (2) + other 10% (11),13,1,14,1,0,1,2026-11-10
+TECH-1A,100161,Student A16,6.69,Good,,weighted: exam 90% (3) + other 10% (11),14,1,15,0,0,1,2026-11-09
+TECH-1A,100171,Student A17,7.31,Good,,weighted: exam 90% (4) + other 10% (11),15,2,15,0,0,0,2026-11-09
+TECH-1A,100181,Student A18,6.76,Good,,weighted: exam 90% (4) + other 10% (8),12,1,12,2,0,0,2026-11-09
+TECH-1A,100191,Student A19,8.70,Very good,,weighted: exam 90% (4) + other 10% (10),14,1,14,0,0,0,2026-11-09
+TECH-1A,100201,Student A20,4.28,Fail,CONFIRM,weighted: exam 90% (4) + other 10% (10),14,1,15,0,0,1,2026-11-09
+TECH-1A,100211,Student A21,7.18,Good,,weighted: exam 90% (4) + other 10% (8),12,1,13,2,0,1,2026-11-09
+TECH-1A,100221,Student A22,6.47,Pass,,weighted: exam 90% (3) + other 10% (11),14,1,15,0,0,1,2026-11-09
+TECH-1A,100231,Student A23,6.62,Good,,weighted: exam 90% (3) + other 10% (9),12,1,13,2,0,1,2026-11-09
+TECH-1A,100241,Student A24,4.51,Fail,CONFIRM,weighted: exam 90% (2) + other 10% (7),9,0,11,4,0,2,2026-11-09

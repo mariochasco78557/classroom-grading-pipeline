@@ -1,0 +1,152 @@
+{
+  "courseWork": [
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-09-17T08:00:00.000Z",
+      "id": "4301",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Spreadsheet task 1",
+      "topicId": "31",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-09-20T08:00:00.000Z",
+      "id": "4302",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Spreadsheet task 2",
+      "topicId": "31",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-09-23T08:00:00.000Z",
+      "id": "4303",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Spreadsheet task 3",
+      "topicId": "31",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-09-27T08:00:00.000Z",
+      "id": "4304",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Spreadsheet task 4",
+      "topicId": "31",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-09-30T08:00:00.000Z",
+      "id": "4305",
+      "maxPoints": 20,
+      "state": "PUBLISHED",
+      "title": "Presentation task 1",
+      "topicId": "32",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-03T08:00:00.000Z",
+      "id": "4306",
+      "maxPoints": 20,
+      "state": "PUBLISHED",
+      "title": "Presentation task 2",
+      "topicId": "32",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-07T08:00:00.000Z",
+      "id": "4307",
+      "maxPoints": 20,
+      "state": "PUBLISHED",
+      "title": "Presentation task 3",
+      "topicId": "32",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-10T08:00:00.000Z",
+      "id": "4308",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Safe passwords activity",
+      "topicId": "33",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-13T08:00:00.000Z",
+      "id": "4309",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Phishing spot-the-signs",
+      "topicId": "33",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-17T08:00:00.000Z",
+      "id": "4310",
+      "state": "PUBLISHED",
+      "title": "Class discussion (no points)",
+      "topicId": "33",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-20T08:00:00.000Z",
+      "id": "4311",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Extra credit: data chart",
+      "topicId": "31",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-26T08:00:00.000Z",
+      "dueDate": {
+        "day": 2,
+        "month": 11,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4313",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Portfolio check 1",
+      "topicId": "32",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-10-30T08:00:00.000Z",
+      "id": "4314",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Portfolio check 2",
+      "topicId": "32",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000003",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4315",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Portfolio check 3",
+      "topicId": "32",
+      "workType": "ASSIGNMENT"
+    }
+  ]
+}

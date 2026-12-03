@@ -1,0 +1,44 @@
+# Fully commented example. Copy it, edit it, and keep it in version control:
+# the rule set is echoed into the Legend sheet of every workbook, with a short hash.
+version: 1
+timezone: Europe/Madrid
+
+terms:
+  T1: {from: 2026-09-08, grades_deadline: 2026-11-20}
+
+grading:
+  include_drafts: true          # a draft grade counts when no assigned grade exists yet
+  cap: 10                       # extra credit is capped after normalising to the 0-10 scale
+  missing_overdue: exclude      # exclude | zero: overdue and not handed in
+  late_penalty: 0               # points taken off a late hand-in (0 = off)
+  default_mode: simple          # simple | weighted
+  categories:                   # first match wins; accent and case insensitive
+    exam:
+      match: {title_contains: [exam, unit test], topic_contains: [exams]}
+      weight: 0.9
+    other:
+      match: {default: true}    # the last category must be the default
+      weight: 0.1
+  courses:
+    TECH-1A: {mode: weighted}   # per-course override, keyed by the course name
+  bands:                        # generic labels, edit freely
+    - {label: Fail, below: 5.0}
+    - {label: Pass, min: 5.0}
+    - {label: Good, min: 6.5}
+    - {label: Very good, min: 8.0}
+    - {label: Excellent, min: 9.0}
+  flag_for_confirmation: [Fail] # these bands are marked CONFIRM for a human
+
+due:
+  no_due_date_policy: class_threshold   # class_threshold | never
+  class_threshold: 0.5                  # an undated task is due once half the class handed in or was graded
+
+radar:
+  min_overdue_missing: 2
+  mean_below: 5.0
+  drop_vs_previous: 1.5
+  days_without_activity: 14
+  names_in_digest: initials     # initials | full | none
+
+export:
+  manual_columns: [Notes]       # columns a person fills in; preserved on regeneration

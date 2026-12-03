@@ -1,0 +1,46 @@
+{
+  "studentSubmissions": [
+    {
+      "courseId": "9100000003",
+      "courseWorkId": "4313",
+      "creationTime": "2026-10-26T08:00:00.000Z",
+      "id": "4313-21",
+      "late": false,
+      "state": "NEW",
+      "updateTime": "2026-10-26T08:00:00.000Z",
+      "userId": "300211"
+    },
+    {
+      "assignedGrade": 7.0,
+      "courseId": "9100000003",
+      "courseWorkId": "4313",
+      "creationTime": "2026-10-26T08:00:00.000Z",
+      "draftGrade": 7.0,
+      "id": "4313-22",
+      "late": false,
+      "state": "RETURNED",
+      "updateTime": "2026-11-02T09:00:00.000Z",
+      "userId": "300221"
+    },
+    {
+      "courseId": "9100000003",
+      "courseWorkId": "4313",
+      "creationTime": "2026-10-26T08:00:00.000Z",
+      "id": "4313-23",
+      "late": false,
+      "state": "CREATED",
+      "updateTime": "2026-10-26T08:00:00.000Z",
+      "userId": "300231"
+    },
+    {
+      "courseId": "9100000003",
+      "courseWorkId": "4313",
+      "creationTime": "2026-10-26T08:00:00.000Z",
+      "id": "4313-24",
+      "late": false,
+      "state": "NEW",
+      "updateTime": "2026-10-26T08:00:00.000Z",
+      "userId": "300241"
+    }
+  ]
+}

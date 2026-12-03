@@ -1,0 +1,24 @@
+{
+  "topic": [
+    {
+      "courseId": "9100000001",
+      "name": "Unit 1: Design process",
+      "topicId": "11"
+    },
+    {
+      "courseId": "9100000001",
+      "name": "Unit 2: Materials",
+      "topicId": "12"
+    },
+    {
+      "courseId": "9100000001",
+      "name": "Unit 3: Structures and mechanisms",
+      "topicId": "13"
+    },
+    {
+      "courseId": "9100000001",
+      "name": "Exams",
+      "topicId": "14"
+    }
+  ]
+}

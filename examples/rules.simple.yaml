@@ -1,0 +1,17 @@
+# Simple mean of every graded task. Drafts are excluded, so only returned grades count.
+version: 1
+timezone: Europe/Madrid
+terms:
+  T1: {from: 2026-09-08, grades_deadline: 2026-11-20}
+grading:
+  include_drafts: false
+  cap: 10
+  missing_overdue: exclude
+  default_mode: simple
+  bands:
+    - {label: Fail, below: 5.0}
+    - {label: Pass, min: 5.0}
+    - {label: Good, min: 6.5}
+    - {label: Very good, min: 8.0}
+    - {label: Excellent, min: 9.0}
+  flag_for_confirmation: [Fail]

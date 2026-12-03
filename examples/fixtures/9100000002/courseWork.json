@@ -1,0 +1,289 @@
+{
+  "courseWork": [
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-09-17T08:00:00.000Z",
+      "dueDate": {
+        "day": 24,
+        "month": 9,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4201",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Light sensor lab",
+      "topicId": "21",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-09-20T08:00:00.000Z",
+      "dueDate": {
+        "day": 27,
+        "month": 9,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4202",
+      "maxPoints": 20,
+      "state": "PUBLISHED",
+      "title": "Distance sensor lab",
+      "topicId": "21",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-09-23T08:00:00.000Z",
+      "dueDate": {
+        "day": 30,
+        "month": 9,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4203",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Sensor quiz",
+      "topicId": "21",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-09-27T08:00:00.000Z",
+      "dueDate": {
+        "day": 4,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4204",
+      "maxPoints": 100,
+      "state": "PUBLISHED",
+      "title": "Line follower, part 1",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-09-30T08:00:00.000Z",
+      "dueDate": {
+        "day": 7,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4205",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Motor speed lab",
+      "topicId": "22",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-03T08:00:00.000Z",
+      "dueDate": {
+        "day": 10,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4206",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Servo calibration",
+      "topicId": "22",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-07T08:00:00.000Z",
+      "dueDate": {
+        "day": 14,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4207",
+      "maxPoints": 20,
+      "state": "PUBLISHED",
+      "title": "Motor quiz",
+      "topicId": "22",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-10T08:00:00.000Z",
+      "dueDate": {
+        "day": 17,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4208",
+      "maxPoints": 100,
+      "state": "PUBLISHED",
+      "title": "Line follower, part 2",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-13T08:00:00.000Z",
+      "dueDate": {
+        "day": 20,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4209",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Obstacle avoidance",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-17T08:00:00.000Z",
+      "dueDate": {
+        "day": 24,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4210",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Code review",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-20T08:00:00.000Z",
+      "dueDate": {
+        "day": 27,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4211",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Maze planning",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-23T08:00:00.000Z",
+      "dueDate": {
+        "day": 30,
+        "month": 10,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4212",
+      "maxPoints": 100,
+      "state": "PUBLISHED",
+      "title": "Maze robot demo",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-26T08:00:00.000Z",
+      "dueDate": {
+        "day": 2,
+        "month": 11,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4213",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Lab notebook check",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-10-30T08:00:00.000Z",
+      "dueDate": {
+        "day": 6,
+        "month": 11,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4214",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Showcase poster",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    },
+    {
+      "courseId": "9100000002",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "dueDate": {
+        "day": 9,
+        "month": 11,
+        "year": 2026
+      },
+      "dueTime": {
+        "hours": 22,
+        "minutes": 0
+      },
+      "id": "4215",
+      "maxPoints": 10,
+      "state": "PUBLISHED",
+      "title": "Peer feedback",
+      "topicId": "23",
+      "workType": "ASSIGNMENT"
+    }
+  ]
+}

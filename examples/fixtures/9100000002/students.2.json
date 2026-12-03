@@ -1,0 +1,52 @@
+{
+  "students": [
+    {
+      "courseId": "9100000002",
+      "profile": {
+        "id": "200211",
+        "name": {
+          "familyName": "B21",
+          "fullName": "Student B21",
+          "givenName": "Student"
+        }
+      },
+      "userId": "200211"
+    },
+    {
+      "courseId": "9100000002",
+      "profile": {
+        "id": "200221",
+        "name": {
+          "familyName": "B22",
+          "fullName": "Student B22",
+          "givenName": "Student"
+        }
+      },
+      "userId": "200221"
+    },
+    {
+      "courseId": "9100000002",
+      "profile": {
+        "id": "200231",
+        "name": {
+          "familyName": "B23",
+          "fullName": "Student B23",
+          "givenName": "Student"
+        }
+      },
+      "userId": "200231"
+    },
+    {
+      "courseId": "9100000002",
+      "profile": {
+        "id": "200241",
+        "name": {
+          "familyName": "B24",
+          "fullName": "Student B24",
+          "givenName": "Student"
+        }
+      },
+      "userId": "200241"
+    }
+  ]
+}

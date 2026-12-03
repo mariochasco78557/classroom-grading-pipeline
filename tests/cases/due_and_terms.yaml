@@ -1,0 +1,56 @@
+- name: an undated task becomes due when half of the class has handed in
+  course:
+    students: [A, B, C, D]
+    work: [{id: w1, max: 10}]
+    subs:
+      - {work: w1, student: A, state: RETURNED, grade: 7}
+      - {work: w1, student: B, state: TURNED_IN}
+  expect:
+    A: {overdue_missing: 0}
+    C: {overdue_missing: 1}
+
+- name: an undated task stays pending below the threshold
+  course:
+    students: [A, B, C, D]
+    work: [{id: w1, max: 10}]
+    subs: [{work: w1, student: A, state: TURNED_IN}]
+  expect: {C: {overdue_missing: 0}}
+
+- name: the never policy keeps undated tasks pending
+  rules: {due: {no_due_date_policy: never}}
+  course:
+    students: [A, B]
+    work: [{id: w1, max: 10}]
+    subs:
+      - {work: w1, student: A, state: RETURNED, grade: 7}
+      - {work: w1, student: B, state: RETURNED, grade: 7}
+  expect: {A: {overdue_missing: 0}}
+
+- name: due exactly now is not yet overdue
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-11-10T09:00:00Z"}]
+  expect: {S1: {overdue_missing: 0}}
+
+- name: coursework outside the term window is ignored
+  term: T1
+  course:
+    students: [S1]
+    work:
+      - {id: w1, max: 10, due: "2026-06-20T22:00:00Z", created: "2026-06-10T08:00:00Z"}
+      - {id: w2, max: 10, due: "2026-10-01T22:00:00Z"}
+    subs:
+      - {work: w1, student: S1, state: RETURNED, grade: 1}
+      - {work: w2, student: S1, state: RETURNED, grade: 9}
+  expect: {S1: {mean: 9.0, counted: 1}}
+
+- name: without a term every task counts
+  course:
+    students: [S1]
+    work:
+      - {id: w1, max: 10, due: "2026-06-20T22:00:00Z", created: "2026-06-10T08:00:00Z"}
+      - {id: w2, max: 10, due: "2026-10-01T22:00:00Z"}
+    subs:
+      - {work: w1, student: S1, state: RETURNED, grade: 1}
+      - {work: w2, student: S1, state: RETURNED, grade: 9}
+  expect: {S1: {mean: 5.0, counted: 2}}

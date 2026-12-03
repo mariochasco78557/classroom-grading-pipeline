@@ -1,0 +1,93 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "classroom-grading-pipeline"
+version = "0.1.0"
+description = "Read-only Google Classroom to configurable grading rules, a falling-behind radar and spreadsheets."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mario Chasco" }]
+requires-python = ">=3.11"
+keywords = ["google-classroom", "grading", "oauth", "education", "openpyxl"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Education",
+  "Typing :: Typed",
+]
+dependencies = [
+  "google-auth==2.63.2",
+  "google-auth-oauthlib==1.5.0",
+  "requests==2.34.2",
+  "openpyxl==3.1.5",
+  "PyYAML==6.0.4",
+  "pydantic==2.14.4",
+  "rich==15.0.0",
+]
+
+[project.optional-dependencies]
+keyring = ["keyring==25.7.0"]
+age = ["pyrage==1.4.0"]
+
+[project.scripts]
+cgp = "classroom_grading.cli:main"
+
+[dependency-groups]
+dev = [
+  "ruff==0.17.6",
+  "mypy==2.4.1",
+  "pytest==9.2.0",
+  "pytest-cov==7.1.0",
+  "hypothesis==6.170.27",
+  "pip-audit==2.10.1",
+  "types-PyYAML==6.0.12.20261122",
+  "types-requests==2.33.0.20261030",
+  "types-openpyxl==3.1.5.20261122",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/classroom_grading"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "S", "C4", "PT", "RUF"]
+ignore = ["S101", "E501", "PT018"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106", "S108", "S311", "S603", "S607"]
+"scripts/**" = ["S311"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["google_auth_oauthlib.*", "keyring.*", "pyrage.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["classroom_grading.export.xlsx"]
+disallow_untyped_calls = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.coverage.run]
+source = ["classroom_grading"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true

@@ -1,0 +1,184 @@
+# Table-driven engine cases. `rules` is deep-merged over the base rules in conftest.py.
+# Expected keys are compared per student; omitted keys are not checked.
+- name: mean exactly on a cut belongs to the upper band
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 5}]
+  expect: {S1: {mean: 5.0, band: Pass, flag: ""}}
+
+- name: just below the cut stays in the lower band and is flagged
+  course:
+    students: [S1]
+    work: [{id: w1, max: 100, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 49.9}]
+  expect: {S1: {mean: 4.99, band: Fail, flag: CONFIRM}}
+
+- name: ties at every cut
+  course:
+    students: [A, B, C, D]
+    work: [{id: w1, max: 100, due: "2026-10-01T22:00:00Z"}]
+    subs:
+      - {work: w1, student: A, state: RETURNED, grade: 65}
+      - {work: w1, student: B, state: RETURNED, grade: 80}
+      - {work: w1, student: C, state: RETURNED, grade: 90}
+      - {work: w1, student: D, state: RETURNED, grade: 100}
+  expect:
+    A: {mean: 6.5, band: Good}
+    B: {mean: 8.0, band: Very good}
+    C: {mean: 9.0, band: Excellent}
+    D: {mean: 10.0, band: Excellent}
+
+- name: late hand-in without penalty keeps the grade but is counted as late
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 8, late: true}]
+  expect: {S1: {mean: 8.0, late: 1}}
+
+- name: late penalty is subtracted and floored at zero
+  rules: {grading: {late_penalty: 1.5}}
+  course:
+    students: [A, B]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs:
+      - {work: w1, student: A, state: RETURNED, grade: 8, late: true}
+      - {work: w1, student: B, state: RETURNED, grade: 1, late: true}
+  expect: {A: {mean: 6.5}, B: {mean: 0.0, band: Fail}}
+
+- name: handed in without a grade is awaiting marking and has no mean
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: TURNED_IN}]
+  expect: {S1: {mean: null, band: "", flag: "", awaiting_grade: 1, overdue_missing: 0, method: no grades yet}}
+
+- name: a draft grade counts when drafts are included
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: TURNED_IN, draft: 7}]
+  expect: {S1: {mean: 7.0, drafts_used: 1}}
+
+- name: a draft grade is ignored when drafts are excluded
+  rules: {grading: {include_drafts: false}}
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: TURNED_IN, draft: 7}]
+  expect: {S1: {mean: null, drafts_used: 0, awaiting_grade: 1}}
+
+- name: the assigned grade wins over the draft
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 6, draft: 9}]
+  expect: {S1: {mean: 6.0, drafts_used: 0}}
+
+- name: overdue and missing is excluded by default
+  course:
+    students: [S1]
+    work:
+      - {id: w1, max: 10, due: "2026-10-01T22:00:00Z"}
+      - {id: w2, max: 10, due: "2026-10-05T22:00:00Z"}
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 8}]
+  expect: {S1: {mean: 8.0, overdue_missing: 1, counted: 1}}
+
+- name: overdue and missing counts as zero when configured
+  rules: {grading: {missing_overdue: zero}}
+  course:
+    students: [S1]
+    work:
+      - {id: w1, max: 10, due: "2026-10-01T22:00:00Z"}
+      - {id: w2, max: 10, due: "2026-10-05T22:00:00Z"}
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 8}]
+  expect: {S1: {mean: 4.0, overdue_missing: 1, counted: 2}}
+
+- name: a task due in the future is pending, not missing
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-11-30T22:00:00Z"}]
+  expect: {S1: {mean: null, overdue_missing: 0}}
+
+- name: a student with no submission record for a due task is missing
+  course:
+    students: [S1, S2]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 9}]
+  expect: {S1: {mean: 9.0}, S2: {mean: null, overdue_missing: 1}}
+
+- name: a reclaimed submission is not handed in
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RECLAIMED_BY_STUDENT}]
+  expect: {S1: {handed_in: 0, overdue_missing: 1}}
+
+- name: extra credit is capped at the configured cap
+  course:
+    students: [S1]
+    work: [{id: w1, max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 12}]
+  expect: {S1: {mean: 10.0, band: Excellent}}
+
+- name: a lower cap applies after normalising
+  rules: {grading: {cap: 9}}
+  course:
+    students: [S1]
+    work: [{id: w1, max: 20, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 20}]
+  expect: {S1: {mean: 9.0}}
+
+- name: a task without points is not counted
+  course:
+    students: [S1]
+    work: [{id: w1, max: null, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w1, student: S1, state: RETURNED, grade: 5}]
+  expect: {S1: {mean: null, counted: 0}}
+
+- name: weighted mode combines exam and other categories
+  rules: {grading: {default_mode: weighted}}
+  course:
+    students: [S1]
+    work:
+      - {id: w1, title: "Exam 1", max: 10, due: "2026-10-01T22:00:00Z"}
+      - {id: w2, title: "Homework", max: 10, due: "2026-10-01T22:00:00Z"}
+    subs:
+      - {work: w1, student: S1, state: RETURNED, grade: 4}
+      - {work: w2, student: S1, state: RETURNED, grade: 10}
+  expect: {S1: {mean: 4.6, band: Fail, flag: CONFIRM, method: "weighted: exam 90% (1) + other 10% (1)"}}
+
+- name: weighted mode falls back when a category is empty
+  rules: {grading: {default_mode: weighted}}
+  course:
+    students: [S1]
+    work: [{id: w2, title: "Homework", max: 10, due: "2026-10-01T22:00:00Z"}]
+    subs: [{work: w2, student: S1, state: RETURNED, grade: 7}]
+  expect: {S1: {mean: 7.0, method: "weighted fallback: only other (1); no grades in exam"}}
+
+- name: category matching ignores case and accents and also reads the topic
+  rules: {grading: {default_mode: weighted}}
+  course:
+    topics: {t1: Exams}
+    students: [S1]
+    work:
+      - {id: w1, title: "EXÁMEN final", max: 10, due: "2026-10-01T22:00:00Z"}
+      - {id: w2, title: "Quiz", topic: t1, max: 10, due: "2026-10-01T22:00:00Z"}
+      - {id: w3, title: "Homework", max: 10, due: "2026-10-01T22:00:00Z"}
+    subs:
+      - {work: w1, student: S1, state: RETURNED, grade: 6}
+      - {work: w2, student: S1, state: RETURNED, grade: 8}
+      - {work: w3, student: S1, state: RETURNED, grade: 0}
+  expect: {S1: {mean: 6.3, method: "weighted: exam 90% (2) + other 10% (1)"}}
+
+- name: per-course override switches the mode
+  rules: {grading: {courses: {TEST-1: {mode: weighted}}}}
+  course:
+    students: [S1]
+    work:
+      - {id: w1, title: "Exam 1", max: 10, due: "2026-10-01T22:00:00Z"}
+      - {id: w2, title: "Homework", max: 10, due: "2026-10-01T22:00:00Z"}
+    subs:
+      - {work: w1, student: S1, state: RETURNED, grade: 5}
+      - {work: w2, student: S1, state: RETURNED, grade: 10}
+  expect: {S1: {mean: 5.5}}

@@ -1,0 +1,6 @@
+{
+  "generator": "scripts/make_fixtures.py",
+  "seed": 20261203,
+  "snapshot_at": "2026-11-10T09:00:00+00:00",
+  "synthetic": true
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">classroom-grading-pipeline</title>
+  <desc id="d">Read-only Google Classroom to grading rules, a falling-behind radar and spreadsheets. Deterministic, no model.</desc>
+  <rect width="1280" height="320" rx="16" fill="#f6f8fa"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="none" stroke="#d0d7de"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#1f2328">
+    <text x="64" y="118" font-size="46" font-weight="700">classroom-grading-pipeline</text>
+    <text x="64" y="164" font-size="20" fill="#57606a">Read-only Classroom. Rules in YAML. A radar of who is falling behind.</text>
+    <text x="64" y="204" font-size="22" fill="#0f766e">4 scopes . GET only . encrypted token . no model</text>
+    <g font-size="17" text-anchor="middle">
+      <rect x="64" y="234" width="262" height="44" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+      <text x="195" y="262">Classroom (read-only)</text>
+      <rect x="354" y="234" width="236" height="44" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+      <text x="472" y="262" fill="#0f766e">allowlisted GET</text>
+      <rect x="618" y="234" width="236" height="44" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+      <text x="736" y="262">rules.yaml engine</text>
+      <rect x="882" y="234" width="334" height="44" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+      <text x="1049" y="262" fill="#b45309">xlsx . csv . radar.md</text>
+    </g>
+  </g>
+  <g stroke="#57606a" stroke-width="2" fill="none">
+    <path d="M328 256h22M592 256h22M856 256h22"/>
+  </g>
+  <g fill="#57606a"><path d="M350 250l8 6-8 6zM614 250l8 6-8 6zM878 250l8 6-8 6z"/></g>
+  <g transform="translate(1000 56)" fill="none" stroke-width="3" stroke-linecap="round">
+    <rect x="0" y="0" width="216" height="140" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+    <path d="M24 108V76M64 108V52M104 108V88M144 108V36M184 108V64" stroke="#0f766e"/>
+    <path d="M24 30h168" stroke="#b45309" stroke-dasharray="6 8"/>
+  </g>
+</svg>

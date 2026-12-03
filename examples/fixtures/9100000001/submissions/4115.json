@@ -1,0 +1,216 @@
+{
+  "nextPageToken": "p2",
+  "studentSubmissions": [
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-01",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T16:00:00.000Z",
+      "userId": "100011"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 65.0,
+      "id": "4115-02",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T03:00:00.000Z",
+      "userId": "100021"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-03",
+      "late": false,
+      "state": "NEW",
+      "updateTime": "2026-11-02T08:00:00.000Z",
+      "userId": "100031"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 91.5,
+      "id": "4115-04",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-08T21:00:00.000Z",
+      "userId": "100041"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-05",
+      "late": false,
+      "state": "NEW",
+      "updateTime": "2026-11-02T08:00:00.000Z",
+      "userId": "100051"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-06",
+      "late": false,
+      "state": "NEW",
+      "updateTime": "2026-11-02T08:00:00.000Z",
+      "userId": "100061"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 48.5,
+      "id": "4115-07",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-08T03:00:00.000Z",
+      "userId": "100071"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-08",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-08T23:00:00.000Z",
+      "userId": "100081"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 85.0,
+      "id": "4115-09",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T06:00:00.000Z",
+      "userId": "100091"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-10",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T17:00:00.000Z",
+      "userId": "100101"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-11",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T19:00:00.000Z",
+      "userId": "100111"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 88.5,
+      "id": "4115-12",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-09T12:00:00.000Z",
+      "userId": "100121"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 61.0,
+      "id": "4115-13",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-08T10:00:00.000Z",
+      "userId": "100131"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 75.5,
+      "id": "4115-14",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-08T12:00:00.000Z",
+      "userId": "100141"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-15",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T15:00:00.000Z",
+      "userId": "100151"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "id": "4115-16",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-07T16:00:00.000Z",
+      "userId": "100161"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 70.0,
+      "id": "4115-17",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-09T16:00:00.000Z",
+      "userId": "100171"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 64.5,
+      "id": "4115-18",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-09T06:00:00.000Z",
+      "userId": "100181"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 87.0,
+      "id": "4115-19",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-09T03:00:00.000Z",
+      "userId": "100191"
+    },
+    {
+      "courseId": "9100000001",
+      "courseWorkId": "4115",
+      "creationTime": "2026-11-02T08:00:00.000Z",
+      "draftGrade": 48.5,
+      "id": "4115-20",
+      "late": false,
+      "state": "TURNED_IN",
+      "updateTime": "2026-11-08T00:00:00.000Z",
+      "userId": "100201"
+    }
+  ]
+}

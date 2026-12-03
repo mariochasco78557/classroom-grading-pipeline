@@ -1,0 +1,19 @@
+{
+  "topic": [
+    {
+      "courseId": "9100000002",
+      "name": "Sensors",
+      "topicId": "21"
+    },
+    {
+      "courseId": "9100000002",
+      "name": "Motors",
+      "topicId": "22"
+    },
+    {
+      "courseId": "9100000002",
+      "name": "Projects",
+      "topicId": "23"
+    }
+  ]
+}
