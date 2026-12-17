@@ -47,7 +47,7 @@ dev = [
   "pip-audit==2.10.1",
   "types-PyYAML==6.0.12.20261122",
   "types-requests==2.33.0.20261030",
-  "types-openpyxl==3.1.5.20261122",
+  "types-openpyxl==3.1.5.20261204",
 ]
 
 [tool.hatch.build.targets.wheel]
