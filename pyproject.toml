@@ -21,7 +21,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "google-auth==2.63.2",
+  "google-auth==2.63.4",
   "google-auth-oauthlib==1.5.0",
   "requests==2.34.2",
   "openpyxl==3.1.5",
@@ -43,7 +43,7 @@ dev = [
   "mypy==2.4.1",
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "hypothesis==6.170.27",
+  "hypothesis==6.170.40",
   "pip-audit==2.10.1",
   "types-PyYAML==6.0.12.20261122",
   "types-requests==2.33.0.20261030",
